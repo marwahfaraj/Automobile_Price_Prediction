@@ -13,6 +13,7 @@
 ---
 
 # Table of Contents
+- [Run the notebook](#run-the-notebook)
 1. [Background and Motivation](#background-and-motivation)
 2. [Data](#data)
 3. [Pipeline](#pipeline)
@@ -21,6 +22,20 @@
 6. [Machine Learning](#machine-learning)
 7. [Conclusions](#conclusions)
 8. [Further Study](#further-study)
+
+## Run the notebook
+
+From the repository root, set up a Python 3.11 or newer environment and launch JupyterLab.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m jupyterlab
+```
+
+Open `notebooks/car.ipynb`, select the Python 3 kernel for this environment,
+and run all cells in order. The CSV is included in the repository.
 
 ## Background and Motivation
 
