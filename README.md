@@ -37,6 +37,10 @@ python -m jupyterlab
 Open `notebooks/car.ipynb`, select the Python 3 kernel for this environment,
 and run all cells in order. The CSV is included in the repository.
 
+To check the bundled CSV before opening Jupyter, run
+`python scripts/validate_dataset.py`. The check uses only the standard
+library and accepts a path to an alternate CSV as an optional argument.
+
 ## Background and Motivation
 
 This dataset contains information from the 1985 Ward's Automotive Yearbook, focusing on used cars. The aim is to analyze factors affecting the price estimation process.
