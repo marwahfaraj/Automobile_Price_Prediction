@@ -100,16 +100,13 @@ Factors affecting car price include brand, performance, and features.
 - Price correlation with fuel type:
   ![Fuel Type](data/image/fuel_type.png)
 
-# Q: Are expensive cars safer?
+## Insurance Risk by Price Group
 
-Hypothesis testing:
-- Null Hypothesis (H0): The safety rate of expensive cars equals that of cheap cars.
-- Alternative Hypothesis (Ha): The safety rate of expensive cars differs from that of cheap cars.
+The notebook compares the recorded insurance risk rating (`symboling`) for
+cars priced at or below $6,298 and cars above that threshold. The original
+two-sided Mann–Whitney U test reported a p-value of 0.037. The rating is an
+insurance risk measure. The dataset has no direct measure of crash safety.
 
-Using the Mann-Whitney U Test, with a low car price range of $6,298, the result was:
-- p-value = 0.037
-
-The null hypothesis is rejected, indicating that expensive cars are safer.
 ![High vs. Low Price](data/image/high_low_price.png)
 
 ## Machine Learning
@@ -120,7 +117,7 @@ Random Forest Algorithm yielded the best R^2 score among various machine learnin
 
 ## Conclusions
 
-- Expensive cars tend to be safer.
+- The two price groups differ in their recorded insurance risk ratings.
 - Price is strongly related to brand, performance, and specifications.
   - Brand: Jaguar is the most expensive.
   - Performance: Increasing engine size and horsepower correlates with higher prices.
