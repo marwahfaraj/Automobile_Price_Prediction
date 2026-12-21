@@ -111,9 +111,15 @@ insurance risk measure. The dataset has no direct measure of crash safety.
 
 ## Machine Learning
 
-Random Forest Algorithm yielded the best R^2 score among various machine learning algorithms.
+The notebook compares all regressors on the same 25% holdout split with
+`random_state=0`. On that split, random forest had the highest R² (0.874),
+compared with −0.021 for the baseline that predicts the training-set mean.
+These scores describe one split of this historical dataset.
 
-![Score Table](data/image/score_table.png)
+The image below shows the original comparison. Run the notebook to
+generate the current table with the baseline.
+
+![Original model score table](data/image/score_table.png)
 
 ## Conclusions
 
@@ -122,7 +128,7 @@ Random Forest Algorithm yielded the best R^2 score among various machine learnin
   - Brand: Jaguar is the most expensive.
   - Performance: Increasing engine size and horsepower correlates with higher prices.
   - Specifications: Rear-wheel drive cars are more expensive, and curb weight influences price, especially with diesel fuel types.
-- Random Forest Algorithm achieved the highest accuracy with an R^2 score of 0.87.
+- Random forest had the highest held-out R² among the models compared.
 
 ## Further Study
 
