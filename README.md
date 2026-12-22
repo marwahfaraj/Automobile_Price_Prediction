@@ -14,15 +14,13 @@
 
 # Table of Contents
 1. [Background and Motivation](#background-and-motivation)
-2. [Data](#data)  
-    - [Description](#description)
-    - [Pipeline](#pipeline)  
-   
-5. [Exploration](#exploration)
-6. [Visualization](#visualization)
-7. [Machine Learning](#machine-learning)
-8. [Conclusions](#conclusions)
-9. [Further Study](#further-study)
+2. [Data](#data)
+3. [Pipeline](#pipeline)
+4. [Exploration](#exploration)
+5. [Visualization](#visualization)
+6. [Machine Learning](#machine-learning)
+7. [Conclusions](#conclusions)
+8. [Further Study](#further-study)
 
 ## Background and Motivation
 
@@ -39,13 +37,13 @@ This dataset includes information from 1985 Ward's Automotive Yearbook. It compr
 
 ## Pipeline
 
-The uncompressed CSV data is 41.8+ KB with 5530 records. Analysis is performed using pandas, numpy, scipy, matplotlib, and seaborn libraries.
+The [source CSV](data/Automobile_data.csv) contains 205 rows and 26 columns. The analysis and model comparison are in the [Jupyter notebook](notebooks/car.ipynb). The pipeline uses pandas, NumPy, SciPy, Matplotlib, and seaborn.
 
 ---
 
 ## Exploration
 
-The dataset doesn't contain null values, but some columns lack statistics. Further exploration revealed '?' symbols, unexpected data types, and numerical values presented alphabetically.
+The raw CSV uses `?` to mark missing values. The exploratory analysis also found unexpected data types and numerical values represented as text.
 
 ## Visualization
 
